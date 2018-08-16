@@ -4,6 +4,6 @@ La Aplicación desarrollada en Windows permite migrar usuarios entre granjas(Far
 
 
 
-** Windows application to migrate SharePoint 2010,2013 y 2016 ** (on premise)
+** Windows application to migrate User SharePoint 2010,2013 y 2016 ** (on premise)
 
 The application developed in Windows allows users to migrate between farms (Farm). This application migrates users between 2 sites that have the same active directory.
